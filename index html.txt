@@ -1,0 +1,28 @@
+{% if students %}
+    {% for s in students %}
+        <tr>
+            <td>{{ s.rank }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.quiz_avg }}</td>
+            <td>{{ s.act_avg }}</td>
+            <td>{{ s.midterm }}</td>
+            <td>{{ s.final }}</td>
+            <td><strong>{{ s.grade }}%</strong></td>
+            <td>{{ s.equivalent }}</td>
+            <td>
+                {% if s.grade >= 75 %}
+                    <span class="badge-pass">{{ s.remark }}</span>
+                {% else %}
+                    <span class="badge-fail">{{ s.remark }}</span>
+                {% endif %}
+            </td>
+            <td>
+                <button class="btn-delete" onclick="deleteStudent('{{ s.name }}')">Delete</button>
+            </td>
+        </tr>
+    {% endfor %}
+{% else %}
+    <tr>
+        <td colspan="10" class="empty-row">No student records yet. Add a student above to get started.</td>
+    </tr>
+{% endif %}

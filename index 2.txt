@@ -1,0 +1,20 @@
+<div class="stat-item">
+    <span class="stat-label">Students</span>
+    <span class="stat-value" id="stat-count">{{ stats.count }}</span>
+</div>
+<div class="stat-item">
+    <span class="stat-label">Class Mean</span>
+    <span class="stat-value" id="stat-mean">{{ stats.mean }}</span>
+</div>
+<div class="stat-item">
+    <span class="stat-label">Highest Grade</span>
+    <span class="stat-value" id="stat-highest">{{ stats.highest }}</span>
+</div>
+<div class="stat-item">
+    <span class="stat-label">Highest Grade</span>
+    <span class="stat-value" id="stat-lowest">{{ stats.lowest }}</span>
+</div>
+<div class="stat-item">
+    <span class="stat-label">Passed / Failed</span>
+    <span class="stat-value" id="stat-pass-fail">{{ stats.passed }} / {{ stats.failed }}</span>
+</div>
